@@ -17,11 +17,15 @@ public class ScannerTesting {
 
         Scanner scanner = new Scanner(System.in);
 
+        System.out.println("First number please: ");
         int num1 = scanner.nextInt()  ;  // the first value from the user
 
+        System.out.println("Second number please: ");
         int num2 = scanner.nextInt(); //the second value from the user
 
         int sum = num1 + num2; 
+
+      
 
         scanner.close();
 
